@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>MathMicroservice.Client</id>
+    <version>1.0.0</version>
+    <title>MathMicroservice Client</title>
+    <authors>AI Assistant</authors>
+    <description>Client library for MathMicroservice</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework="net9.0">
+        <dependency id="Microsoft.Extensions.Http" version="10.0.2" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\AI_Games\BuildPipeline\MathMicroservice.Client\bin\Debug\net9.0\MathMicroservice.Client.dll" target="lib\net9.0\MathMicroservice.Client.dll" />
+  </files>
+</package>

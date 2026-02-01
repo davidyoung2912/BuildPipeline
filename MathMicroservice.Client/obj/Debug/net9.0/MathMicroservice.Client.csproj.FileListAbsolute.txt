@@ -1,0 +1,12 @@
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\bin\Debug\net9.0\MathMicroservice.Client.deps.json
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\bin\Debug\net9.0\MathMicroservice.Client.dll
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\bin\Debug\net9.0\MathMicroservice.Client.pdb
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\obj\Debug\net9.0\MathMicroservice.Client.csproj.AssemblyReference.cache
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\obj\Debug\net9.0\MathMicroservice.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\obj\Debug\net9.0\MathMicroservice.Client.AssemblyInfoInputs.cache
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\obj\Debug\net9.0\MathMicroservice.Client.AssemblyInfo.cs
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\obj\Debug\net9.0\MathMicroservice.Client.csproj.CoreCompileInputs.cache
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\obj\Debug\net9.0\MathMicroservice.Client.dll
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\obj\Debug\net9.0\refint\MathMicroservice.Client.dll
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\obj\Debug\net9.0\MathMicroservice.Client.pdb
+C:\AI_Games\BuildPipeline\MathMicroservice.Client\obj\Debug\net9.0\ref\MathMicroservice.Client.dll

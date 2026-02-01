@@ -1,0 +1,12 @@
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\MathMicroservice.exe
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\appsettings.Development.json
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\appsettings.json
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\MathMicroservice.dll
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\MathMicroservice.deps.json
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\MathMicroservice.runtimeconfig.json
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\MathMicroservice.pdb
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\Microsoft.OpenApi.dll
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\Swashbuckle.AspNetCore.Swagger.dll
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\AI_Games\BuildPipeline\MathMicroservice\publish_test\MathMicroservice.xml

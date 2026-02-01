@@ -1,0 +1,31 @@
+Summary
+  Generated on: 1/31/2026 - 3:41:21 PM
+  Coverage date: 1/31/2026 - 3:41:09 PM - 1/31/2026 - 3:41:11 PM
+  Parser: MultiReport (2x Cobertura)
+  Assemblies: 3
+  Classes: 5
+  Files: 5
+  Line coverage: 96.7%
+  Covered lines: 60
+  Uncovered lines: 2
+  Coverable lines: 62
+  Total lines: 140
+  Branch coverage: 100% (2 of 2)
+  Covered branches: 2
+  Total branches: 2
+  Method coverage: 100% (11 of 11)
+  Full method coverage: 90.9% (10 of 11)
+  Covered methods: 11
+  Fully covered methods: 10
+  Total methods: 11
+
+CostMicroservice                                91.6%
+  CostMicroservice.Controllers.CostController    100%
+  Program                                       87.5%
+
+MathMicroservice                                 100%
+  MathMicroservice.Controllers.MathController    100%
+  Program                                        100%
+
+MathMicroservice.Client                          100%
+  MathMicroservice.Client.MathClient             100%
